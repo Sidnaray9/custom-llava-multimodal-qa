@@ -1,0 +1,25 @@
+# Shared settings; each experiment file overrides what it changes.
+vision_model: AlpachinoNLP/LongCLIP-ViT-B-32
+text_model: Qwen/Qwen3-0.6B
+data:
+  root: data/corpus                       # folder holding images/ and the JSONL files
+  train: data/corpus/vqa_train.jsonl
+  val: data/corpus/vqa_val_with_images.jsonl
+  test: data/corpus/vqa_test_with_images.jsonl
+  train_limit: 4000                       # fixed prefix of the training file
+max_text_length: 192
+projector: mlp
+answer_leading_space: true
+train:
+  lr: 1.0e-3
+  epochs: 1
+  batch_size: 2
+  grad_accum: 4
+  weight_decay: 0.01
+  schedule: constant
+  warmup_ratio: 0.0
+  seed: 0
+  checkpoint_every: 0
+lora: null
+init_projector: null                      # path to trainable_weights.pt of a projector run
+freeze_projector: false

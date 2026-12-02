@@ -1,0 +1,19 @@
+{
+  "note": "Validation results of the original Colab runs (single run each, seed 0, 3,300 validation questions). Re-running scripts/run_experiment.py writes results/<name>.json in the same shape.",
+  "alignment": {"validation_caption_accuracy": 0.9983, "test_captions": 1000, "test_unique_images": 996},
+  "runs": [
+    {"name": "baseline", "train_rows": 4000, "trainable_parameters": 1837056, "val_accuracy": 0.2685,
+     "val_prediction_counts": {"A": 549, "B": 980, "C": 267, "D": 1504}},
+    {"name": "exp1_answer_tokens", "train_rows": 4000, "trainable_parameters": 1837056, "val_accuracy": 0.4788,
+     "val_prediction_counts": {"A": 892, "B": 742, "C": 983, "D": 683}},
+    {"name": "exp2_gated_global", "train_rows": 4000, "trainable_parameters": 2629633, "val_accuracy": 0.2618,
+     "val_prediction_counts": {"A": 771, "B": 164, "C": 109, "D": 2256}},
+    {"name": "exp3_lora", "train_rows": 4000, "trainable_parameters": 2293760, "val_accuracy": 0.5558,
+     "val_prediction_counts": {"A": 1100, "B": 719, "C": 594, "D": 887}},
+    {"name": "exp4_lora_16k", "train_rows": 16000, "trainable_parameters": 2293760, "val_accuracy": 0.6088,
+     "val_prediction_counts": {"A": 850, "B": 750, "C": 952, "D": 748}},
+    {"name": "final_full", "train_rows": 56055, "trainable_parameters": 2293760, "val_accuracy": 0.6521,
+     "val_prediction_counts": {"A": 824, "B": 856, "C": 864, "D": 756}}
+  ],
+  "val_gold_counts": {"A": 842, "B": 823, "C": 832, "D": 803}
+}

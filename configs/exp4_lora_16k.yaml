@@ -1,0 +1,6 @@
+name: exp4_lora_16k
+init_projector: outputs/exp1_answer_tokens/trainable_weights.pt
+freeze_projector: true
+lora: {rank: 8, alpha: 16, dropout: 0.05, targets: [q_proj, k_proj, v_proj, o_proj]}
+data: {train_limit: 16000}
+train: {lr: 2.0e-4}

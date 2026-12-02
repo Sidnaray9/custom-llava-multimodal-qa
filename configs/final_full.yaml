@@ -1,0 +1,6 @@
+name: final_full
+init_projector: outputs/exp1_answer_tokens/trainable_weights.pt
+freeze_projector: true
+lora: {rank: 8, alpha: 16, dropout: 0.05, targets: [q_proj, k_proj, v_proj, o_proj]}
+data: {train_limit: null}                 # all 56,055 labelled questions
+train: {lr: 2.0e-4, schedule: cosine, warmup_ratio: 0.05, checkpoint_every: 4000}

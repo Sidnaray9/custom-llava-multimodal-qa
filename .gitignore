@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.env
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+
+# data, checkpoints and predictions
+data/*
+!data/README.md
+outputs/
+*.pt
+*.safetensors
+*.jsonl

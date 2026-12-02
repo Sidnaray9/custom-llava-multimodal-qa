@@ -1,0 +1,2 @@
+name: baseline
+answer_leading_space: false               # bare "A".."D" tokens: the original mistake
